@@ -28,6 +28,7 @@ tool/check.dart         ← kiểm tra catalog trước khi push
 ```json
 {
   "id": "cathedral",
+  "version": 1,
   "name": "Thánh đường",
   "question": "Điều gì vẫn còn ý nghĩa, khi mọi ồn ào của hôm nay đã lắng xuống?",
   "images": ["spaces/cathedral/1.jpg", "spaces/cathedral/2.jpg"],
@@ -59,6 +60,15 @@ dart tool/check.dart
 - Nhạc: MP3/OGG khoảng 128 kbps. Mỗi file dưới 20 MB (GitHub chặn file trên 100 MB).
 - `id` chỉ gồm chữ thường, số và dấu `-`, và không đổi sau khi đã phát hành
   (app dùng `id` để biết không gian nào đã tải).
+
+## Sửa một không gian đã phát hành
+
+App chỉ tải lại một không gian khi `version` của nó tăng. Mỗi lần đổi ảnh, nhạc, tên hoặc câu hỏi:
+
+1. **Tăng `version` thêm 1.** Không tăng thì máy đã tải sẽ giữ bản cũ.
+2. **Đặt tên file mới** (ví dụ `music-v2.mp3`, `1-v2.jpg`) thay vì ghi đè file cũ,
+   để CDN hoặc bộ nhớ đệm không trả về file cũ. Xóa file cũ khỏi repo nếu không còn dùng.
+3. Trong app, ô của không gian đó sẽ hiện biểu tượng cập nhật; chạm vào để tải bản mới.
 
 ## Nguồn gợi ý
 

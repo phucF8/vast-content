@@ -3,6 +3,7 @@
   "spaces": [
     {
       "id": "cathedral",
+      "version": 1,
       "name": "Thánh đường",
       "question": "Có điều gì lớn hơn bạn vẫn luôn ở đó, ngay cả khi bạn không để ý?",
       "images": ["spaces/cathedral/1.jpg"],
@@ -26,6 +27,7 @@
     },
     {
       "id": "cosmos",
+      "version": 1,
       "name": "Vũ trụ",
       "question": "Mỗi đốm sáng là một thiên hà. Điều gì của hôm nay sẽ còn quan trọng sau mười năm nữa?",
       "images": ["spaces/cosmos/1.jpg"],
@@ -49,6 +51,7 @@
     },
     {
       "id": "night-sea",
+      "version": 1,
       "name": "Biển đêm",
       "question": "Nếu chỉ còn biển và trời, bạn muốn mang theo điều gì vào giấc ngủ?",
       "images": ["spaces/night-sea/1.jpg"],

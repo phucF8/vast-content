@@ -35,6 +35,10 @@ List<String> check(String root) {
     } else if (!ids.add(id)) {
       errors.add('$where: id bị trùng');
     }
+    final version = space['version'];
+    if (version is! int || version < 1) {
+      errors.add('$where: version phải là số nguyên >= 1');
+    }
     if ((space['name'] as String? ?? '').trim().isEmpty) {
       errors.add('$where: thiếu name');
     }
