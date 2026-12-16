@@ -32,6 +32,7 @@ tool/check.dart         ← kiểm tra catalog trước khi push
   "name": "Thánh đường",
   "question": "Điều gì vẫn còn ý nghĩa, khi mọi ồn ào của hôm nay đã lắng xuống?",
   "intro": "Câu dẫn đầu buổi, app đọc bằng giọng máy (không bắt buộc).",
+  "texts": ["Lời suy ngẫm hiện thưa trong buổi.", "Mỗi đoạn một chuỗi, xuống dòng bằng \n."],
   "images": ["spaces/cathedral/1.jpg", "spaces/cathedral/2.jpg"],
   "audio": ["spaces/cathedral/1.mp3", "spaces/cathedral/2.mp3"],
   "credits": [

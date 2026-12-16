@@ -3,10 +3,17 @@
   "spaces": [
     {
       "id": "cathedral",
-      "version": 2,
+      "version": 3,
       "name": "Thánh đường",
       "question": "Có điều gì lớn hơn bạn vẫn luôn ở đó, ngay cả khi bạn không để ý?",
       "intro": "Mái vòm này đã đứng gần hai nghìn năm. Hàng triệu người từng ngước lên đúng chỗ này, mỗi người mang theo một ngày như ngày của bạn.",
+      "texts": [
+        "Người đặt viên đá đầu tiên\nbiết mình sẽ không thấy mái vòm hoàn thành.\nHọ vẫn đặt.",
+        "Có những thứ được xây\nkhông phải cho một đời người,\nmà cho rất nhiều đời người sau.",
+        "Ánh sáng lọt qua lỗ tròn trên mái\nđã đi qua cùng một con đường\nsuốt hai mươi thế kỷ.",
+        "Hãy nghĩ đến dòng thời gian vô tận phía trước và phía sau.\nGiữa hai vực thẳm ấy, một ngày của ta là gì?\n— Marcus Aurelius",
+        "Ở đây, tiếng bước chân cũng tự nhỏ lại."
+      ],
       "images": ["spaces/cathedral/1.jpg"],
       "audio": "spaces/cathedral/music.mp3",
       "credits": [
@@ -28,10 +35,17 @@
     },
     {
       "id": "cosmos",
-      "version": 2,
+      "version": 3,
       "name": "Vũ trụ",
       "question": "Mỗi đốm sáng là một thiên hà. Điều gì của hôm nay sẽ còn quan trọng sau mười năm nữa?",
       "intro": "Mỗi đốm sáng bạn sắp thấy là một thiên hà. Ánh sáng ấy đã rời đi từ trước khi có Trái Đất, và chỉ vừa kịp đến đây đêm nay.",
+      "texts": [
+        "Ánh sáng từ những thiên hà xa nhất\nđã lên đường khi chưa có Mặt Trời.\nNó không vội. Nó chỉ đi.",
+        "Mỗi nguyên tử trong cơ thể bạn\nđã từng ở trong lòng một ngôi sao.",
+        "Sự im lặng vĩnh cửu của những khoảng không vô tận này\nkhiến tôi sợ hãi.\n— Blaise Pascal",
+        "Ở khoảng cách này,\nmọi lo lắng của hôm nay\nkhông còn nhìn thấy được.",
+        "Vũ trụ không cần bạn hiểu nó.\nNó chỉ mời bạn nhìn."
+      ],
       "images": ["spaces/cosmos/1.jpg"],
       "audio": "spaces/cosmos/music.mp3",
       "credits": [
@@ -53,10 +67,17 @@
     },
     {
       "id": "night-sea",
-      "version": 2,
+      "version": 3,
       "name": "Biển đêm",
       "question": "Nếu chỉ còn biển và trời, bạn muốn mang theo điều gì vào giấc ngủ?",
       "intro": "Một người đứng trước biển. Biển không cần anh ta hiểu nó. Chỉ cần đứng đó, và để mình nhỏ lại.",
+      "texts": [
+        "Sóng đã vỗ vào bờ này\ntừ trước khi có người đứng nhìn,\nvà sẽ còn vỗ khi không còn ai.",
+        "Biển không trả lời.\nCó lẽ vì nó không cần.",
+        "Mọi thứ đều trôi.\nKhông ai tắm hai lần trên cùng một dòng nước.\n— Heraclitus",
+        "Đứng trước điều quá lớn,\nđôi khi điều duy nhất cần làm\nlà để mình nhỏ lại.",
+        "Thủy triều lên và xuống\nmà không cần ai nhắc."
+      ],
       "images": ["spaces/night-sea/1.jpg"],
       "audio": "spaces/night-sea/music.mp3",
       "credits": [
@@ -78,10 +99,17 @@
     },
     {
       "id": "place-to-think",
-      "version": 2,
+      "version": 3,
       "name": "Nơi để suy ngẫm",
       "question": "Giữa một không gian lớn như thế này, điều gì trong lòng bạn đang cần được lặng yên?",
       "intro": "Cả thế giới đang ngủ quanh bạn, trên những vùng đất bạn chưa từng đến. Hôm nay của bạn chỉ là một chấm nhỏ trên tấm bản đồ đó.",
+      "texts": [
+        "Mỗi vùng đất trên tấm bản đồ\nđều có một người đang nằm xuống ngủ,\nmang theo một ngày như ngày của bạn.",
+        "Ngồi yên một mình trong căn phòng\nlà điều khó nhất.\n— Blaise Pascal (ý)",
+        "Bạn không cần giải quyết mọi thứ tối nay.\nChỉ cần ngồi đây một lúc.",
+        "Thế giới rộng hơn mọi điều bạn đang lo,\nvà nó vẫn đang quay.",
+        "Những câu hỏi lớn không cần trả lời ngay.\nChúng chỉ cần được ở cùng bạn."
+      ],
       "images": [
         "spaces/place-to-think/1.jpg",
         "spaces/place-to-think/2.jpg",

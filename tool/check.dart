@@ -44,6 +44,13 @@ List<String> check(String root) {
     }
 
     final images = List<String>.from(space['images'] as List? ?? const []);
+    final texts = space['texts'];
+    if (texts != null &&
+        (texts is! List ||
+            texts.any((t) => t is! String || t.trim().isEmpty))) {
+      errors.add('$where: texts phải là danh sách các đoạn chữ không rỗng');
+    }
+
     // "audio" is one path or a playlist of paths.
     final rawAudio = space['audio'];
     final audio = rawAudio == null
