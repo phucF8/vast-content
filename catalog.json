@@ -72,6 +72,40 @@
           "license": "CC0"
         }
       ]
+    },
+    {
+      "id": "place-to-think",
+      "version": 1,
+      "name": "Nơi để suy ngẫm",
+      "question": "Giữa một không gian lớn như thế này, điều gì trong lòng bạn đang cần được lặng yên?",
+      "images": [
+        "spaces/place-to-think/1.jpg",
+        "spaces/place-to-think/2.jpg",
+        "spaces/place-to-think/3.jpg"
+      ],
+      "credits": [
+        {
+          "file": "spaces/place-to-think/1.jpg",
+          "title": "YouTube thumbnail \"A Place to Think\", title text removed",
+          "author": "StillSpace",
+          "source": "https://www.youtube.com/@StillSpace_Sound",
+          "license": "© StillSpace, all rights reserved (not licensed)"
+        },
+        {
+          "file": "spaces/place-to-think/2.jpg",
+          "title": "YouTube thumbnail \"Focus\", title text removed",
+          "author": "StillSpace",
+          "source": "https://www.youtube.com/@StillSpace_Sound",
+          "license": "© StillSpace, all rights reserved (not licensed)"
+        },
+        {
+          "file": "spaces/place-to-think/3.jpg",
+          "title": "YouTube thumbnail \"Focus\", title text removed",
+          "author": "StillSpace",
+          "source": "https://www.youtube.com/@StillSpace_Sound",
+          "license": "© StillSpace, all rights reserved (not licensed)"
+        }
+      ]
     }
   ]
 }
