@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "spaces": [
+    {
+      "id": "cathedral",
+      "name": "Thánh đường",
+      "question": "Có điều gì lớn hơn bạn vẫn luôn ở đó, ngay cả khi bạn không để ý?",
+      "images": ["spaces/cathedral/1.jpg"],
+      "audio": "spaces/cathedral/music.mp3",
+      "credits": [
+        {
+          "file": "spaces/cathedral/1.jpg",
+          "title": "Interior of the Pantheon, Rome (c. 1734), National Gallery of Art",
+          "author": "Giovanni Paolo Panini",
+          "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg",
+          "license": "Public Domain"
+        },
+        {
+          "file": "spaces/cathedral/music.mp3",
+          "title": "Soundscape at the end of mass, Cathedral of Chartres",
+          "author": "Joseph SARDIN, BigSoundBank",
+          "source": "https://bigsoundbank.com/output-of-the-cathedral_s0599.html",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "cosmos",
+      "name": "Vũ trụ",
+      "question": "Mỗi đốm sáng là một thiên hà. Điều gì của hôm nay sẽ còn quan trọng sau mười năm nữa?",
+      "images": ["spaces/cosmos/1.jpg"],
+      "audio": "spaces/cosmos/music.mp3",
+      "credits": [
+        {
+          "file": "spaces/cosmos/1.jpg",
+          "title": "Hubble Ultra Deep Field",
+          "author": "NASA, ESA, S. Beckwith (STScI) and the HUDF Team",
+          "source": "https://science.nasa.gov/asset/hubble/hubble-ultra-deep-field-2",
+          "license": "Public Domain (NASA), credit required"
+        },
+        {
+          "file": "spaces/cosmos/music.mp3",
+          "title": "Contemplation",
+          "author": "Joth",
+          "source": "https://opengameart.org/content/contemplation-0",
+          "license": "CC0"
+        }
+      ]
+    },
+    {
+      "id": "night-sea",
+      "name": "Biển đêm",
+      "question": "Nếu chỉ còn biển và trời, bạn muốn mang theo điều gì vào giấc ngủ?",
+      "images": ["spaces/night-sea/1.jpg"],
+      "audio": "spaces/night-sea/music.mp3",
+      "credits": [
+        {
+          "file": "spaces/night-sea/1.jpg",
+          "title": "The Monk by the Sea (1808–1810), Alte Nationalgalerie",
+          "author": "Caspar David Friedrich",
+          "source": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_M%C3%B6nch_am_Meer_-_Google_Art_Project.jpg",
+          "license": "Public Domain"
+        },
+        {
+          "file": "spaces/night-sea/music.mp3",
+          "title": "Nocturne Op. 9 No. 1 in B-flat minor",
+          "author": "Frédéric Chopin, recording by Musopen",
+          "source": "https://archive.org/details/musopen-chopin",
+          "license": "CC0"
+        }
+      ]
+    }
+  ]
+}
