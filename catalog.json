@@ -3,9 +3,10 @@
   "spaces": [
     {
       "id": "cathedral",
-      "version": 1,
+      "version": 2,
       "name": "Thánh đường",
       "question": "Có điều gì lớn hơn bạn vẫn luôn ở đó, ngay cả khi bạn không để ý?",
+      "intro": "Mái vòm này đã đứng gần hai nghìn năm. Hàng triệu người từng ngước lên đúng chỗ này, mỗi người mang theo một ngày như ngày của bạn.",
       "images": ["spaces/cathedral/1.jpg"],
       "audio": "spaces/cathedral/music.mp3",
       "credits": [
@@ -27,9 +28,10 @@
     },
     {
       "id": "cosmos",
-      "version": 1,
+      "version": 2,
       "name": "Vũ trụ",
       "question": "Mỗi đốm sáng là một thiên hà. Điều gì của hôm nay sẽ còn quan trọng sau mười năm nữa?",
+      "intro": "Mỗi đốm sáng bạn sắp thấy là một thiên hà. Ánh sáng ấy đã rời đi từ trước khi có Trái Đất, và chỉ vừa kịp đến đây đêm nay.",
       "images": ["spaces/cosmos/1.jpg"],
       "audio": "spaces/cosmos/music.mp3",
       "credits": [
@@ -51,9 +53,10 @@
     },
     {
       "id": "night-sea",
-      "version": 1,
+      "version": 2,
       "name": "Biển đêm",
       "question": "Nếu chỉ còn biển và trời, bạn muốn mang theo điều gì vào giấc ngủ?",
+      "intro": "Một người đứng trước biển. Biển không cần anh ta hiểu nó. Chỉ cần đứng đó, và để mình nhỏ lại.",
       "images": ["spaces/night-sea/1.jpg"],
       "audio": "spaces/night-sea/music.mp3",
       "credits": [
@@ -75,9 +78,10 @@
     },
     {
       "id": "place-to-think",
-      "version": 1,
+      "version": 2,
       "name": "Nơi để suy ngẫm",
       "question": "Giữa một không gian lớn như thế này, điều gì trong lòng bạn đang cần được lặng yên?",
+      "intro": "Cả thế giới đang ngủ quanh bạn, trên những vùng đất bạn chưa từng đến. Hôm nay của bạn chỉ là một chấm nhỏ trên tấm bản đồ đó.",
       "images": [
         "spaces/place-to-think/1.jpg",
         "spaces/place-to-think/2.jpg",
