@@ -44,8 +44,14 @@ List<String> check(String root) {
     }
 
     final images = List<String>.from(space['images'] as List? ?? const []);
-    final audio = space['audio'] as String?;
-    if (images.isEmpty && audio == null) {
+    // "audio" is one path or a playlist of paths.
+    final rawAudio = space['audio'];
+    final audio = rawAudio == null
+        ? <String>[]
+        : rawAudio is List
+        ? List<String>.from(rawAudio)
+        : [rawAudio as String];
+    if (images.isEmpty && audio.isEmpty) {
       errors.add('$where: cần ít nhất một ảnh hoặc nhạc');
     }
 
@@ -60,7 +66,7 @@ List<String> check(String root) {
       if (file is String) credited.add(file);
     }
 
-    for (final path in [...images, ?audio]) {
+    for (final path in [...images, ...audio]) {
       final file = File('$root/$path');
       if (!file.existsSync()) {
         errors.add('$where: không có file $path');

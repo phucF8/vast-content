@@ -32,7 +32,7 @@ tool/check.dart         ← kiểm tra catalog trước khi push
   "name": "Thánh đường",
   "question": "Điều gì vẫn còn ý nghĩa, khi mọi ồn ào của hôm nay đã lắng xuống?",
   "images": ["spaces/cathedral/1.jpg", "spaces/cathedral/2.jpg"],
-  "audio": "spaces/cathedral/music.mp3",
+  "audio": ["spaces/cathedral/1.mp3", "spaces/cathedral/2.mp3"],
   "credits": [
     {
       "file": "spaces/cathedral/1.jpg",
@@ -44,6 +44,10 @@ tool/check.dart         ← kiểm tra catalog trước khi push
   ]
 }
 ```
+
+   `audio` là một danh sách phát (hoặc một đường dẫn nếu chỉ có một bài). App phát lần lượt,
+   lặp lại từ đầu, và mờ dần khi chuyển bài. Tên bài trong app lấy từ `title` của dòng
+   `credits` cùng file, nên mỗi bài nhạc nên có một dòng credits riêng.
 
 3. Chạy kiểm tra rồi mới commit:
 
